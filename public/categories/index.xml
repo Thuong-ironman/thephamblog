@@ -2,10 +2,25 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Categories on Thuong Pham Blog</title>
-    <link>http://localhost:1313/categories/</link>
+    <link>https://congthuongpham.com/categories/</link>
     <description>Recent content in Categories on Thuong Pham Blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <atom:link href="http://localhost:1313/categories/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 02 Apr 2026 12:00:00 +0000</lastBuildDate>
+    <atom:link href="https://congthuongpham.com/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Algorithms</title>
+      <link>https://congthuongpham.com/categories/algorithms/</link>
+      <pubDate>Thu, 02 Apr 2026 12:00:00 +0000</pubDate>
+      <guid>https://congthuongpham.com/categories/algorithms/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Books</title>
+      <link>https://congthuongpham.com/categories/books/</link>
+      <pubDate>Thu, 02 Apr 2026 11:00:00 +0000</pubDate>
+      <guid>https://congthuongpham.com/categories/books/</guid>
+      <description></description>
+    </item>
   </channel>
 </rss>

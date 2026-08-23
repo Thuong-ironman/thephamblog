@@ -124,7 +124,7 @@ home = ["HTML", "RSS"]
   
   [[params.additional_menus]]
   title =  "ARCHIVE"
-  href =  "/archive/"
+  href =  "/archive"
   [[params.additional_menus]]
   title =  "NOTES"
   href =  "/notes/"

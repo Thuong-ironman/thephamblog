@@ -2,12 +2,33 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/about/</loc>
+    <loc>https://congthuongpham.com/categories/algorithms/</loc>
+    <lastmod>2026-04-02T12:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>https://congthuongpham.com/categories/</loc>
+    <lastmod>2026-04-02T12:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
+    <loc>https://congthuongpham.com/2026/04/02/slam-ros2/</loc>
+    <lastmod>2026-04-02T12:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/</loc>
+    <loc>https://congthuongpham.com/</loc>
+    <lastmod>2026-04-02T12:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://congthuongpham.com/books/</loc>
+    <lastmod>2026-04-02T11:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://congthuongpham.com/categories/books/</loc>
+    <lastmod>2026-04-02T11:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://congthuongpham.com/tags/books/</loc>
+    <lastmod>2026-04-02T11:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://congthuongpham.com/tags/</loc>
+    <lastmod>2026-04-02T11:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://congthuongpham.com/2026/04/02/books-thebrain/</loc>
+    <lastmod>2026-04-02T11:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://congthuongpham.com/about/</loc>
   </url>
 </urlset>
